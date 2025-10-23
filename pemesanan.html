@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pemesanan Alat Gunung - Universe Outdoor</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="site-wrap">
+    <header class="site-header">
+      <div class="header-inner">
+        <a href="index.html" class="logo">⛺ Universe Outdoor</a>
+        <nav class="main-nav">
+          <a href="index.html">Beranda</a>
+          <a href="produk.html">Produk</a>
+          <a href="pemesanan.html" class="active">Pemesanan</a>
+          <a href="kontak.html">Kontak</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container form-page">
+      <div class="form-card">
+        <h2>Form Tambah ke Keranjang</h2>
+        <form id="addToCartForm" class="contact-form">
+          <label>Nama Lengkap</label>
+          <input type="text" id="nama" placeholder="Masukkan nama anda" required />
+
+          <label>No. Telepon</label>
+          <input type="tel" id="telepon" placeholder="081234567890" required />
+
+          <label>Pilih Produk</label>
+          <select id="produk" required>
+            <option value="">-- Pilih Produk --</option>
+            <option value="Tenda 2 Orang" data-harga="50000">Tenda 2 Orang - Rp50.000/hari</option>
+            <option value="Tenda 4 Orang" data-harga="75000">Tenda 4 Orang - Rp75.000/hari</option>
+            <option value="Carrier 60L" data-harga="40000">Carrier 60L - Rp40.000/hari</option>
+            <option value="Sleeping Bag" data-harga="20000">Sleeping Bag - Rp20.000/hari</option>
+            <option value="Matras Outdoor" data-harga="10000">Matras Outdoor - Rp10.000/hari</option>
+            <option value="Jaket Gunung" data-harga="30000">Jaket Gunung - Rp30.000/hari</option>
+            <option value="Sepatu Gunung" data-harga="35000">Sepatu Gunung - Rp35.000/hari</option>
+            <option value="Headlamp" data-harga="15000">Headlamp - Rp15.000/hari</option>
+            <option value="Kompor Portable" data-harga="25000">Kompor Portable - Rp25.000/hari</option>
+            <option value="Cooking Set" data-harga="30000">Cooking Set - Rp30.000/hari</option>
+            <option value="Raincoat" data-harga="15000">Raincoat Pendaki - Rp15.000/hari</option>
+            <option value="Trekking Pole" data-harga="15000">Trekking Pole - Rp15.000/hari</option>
+            <option value="Kompas Gunung" data-harga="10000">Kompas Gunung - Rp10.000/hari</option>
+            <option value="Lampu Tenda" data-harga="10000">Lampu Tenda - Rp10.000/hari</option>
+            <option value="Sarung Tangan" data-harga="10000">Sarung Tangan Outdoor - Rp10.000/hari</option>
+            <option value="Botol Air" data-harga="5000">Botol Air 1L - Rp5.000/hari</option>
+            <option value="Kursi Lipat" data-harga="20000">Kursi Lipat Outdoor - Rp20.000/hari</option>
+            <option value="Meja Lipat" data-harga="25000">Meja Lipat Outdoor - Rp25.000/hari</option>
+            <option value="Peralatan Makan" data-harga="10000">Peralatan Makan - Rp10.000/hari</option>
+            <option value="Kompor Besar" data-harga="40000">Kompor Besar - Rp40.000/hari</option>
+          </select>
+
+          <label>Jumlah Barang</label>
+          <input type="number" id="jumlah" min="1" value="1" required />
+
+          <label>Lama Sewa (hari)</label>
+          <input type="number" id="durasi" min="1" value="1" required />
+
+          <button type="submit" class="btn-primary">Tambah ke Keranjang</button>
+        </form>
+      </div>
+    </main>
+
+    <section class="container">
+      <h2 class="page-title">Keranjang Saya</h2>
+      <div id="cart-container" class="riwayat-box">
+        <p>Keranjang masih kosong.</p>
+      </div>
+
+      <div id="cart-total" class="total-box">Total: Rp0</div>
+      <button id="checkout-btn" class="btn-outline">Pesan Semua via WhatsApp</button>
+    </section>
+
+    
+  <!-- ===== FOOTER UTAMA (gabungan) ===== -->
+<footer class="site-footer">
+  <div class="footer-container">
+    <div class="footer-brand">
+      <h2 class="footer-title">Universe Outdoor</h2>
+      <p class="footer-desc">Penyewaan perlengkapan pendakian terbaik — cepat, aman, dan terpercaya.</p>
+    </div>
+
+    <div class="footer-links">
+      <h4>Navigasi</h4>
+      <ul>
+        <li><a href="index.html">Beranda</a></li>
+        <li><a href="produk.html">Produk</a></li>
+        <li><a href="pemesanan.html">Pemesanan</a></li>
+        <li><a href="kontak.html">Kontak</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-contact">
+      <h4>Hubungi Kami</h4>
+      <p>Email: universeoutdoor@gmail.com</p>
+      <p>WhatsApp: +62 882-1085-4812</p>
+    </div>
+  </div>
+
+  <!-- COPYRIGHT / BOTTOM -->
+  <div class="footer-bottom">
+    <p><strong>© 2025 Universe Outdoor</strong> — All Rights Reserved</p>
+    <p class="footer-team">
+      Dibuat oleh: 
+      <span>Zidan Syawalan Purnama</span> (I.2410333) • 
+      <span>Achmaf Suherman</span> (I.2410545) • 
+      <span>M. Maulana Ahdan</span> (I.2410594)
+    </p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
